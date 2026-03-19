@@ -1,0 +1,45 @@
+.dashboard-container {
+  display: flex;
+  align-items: flex-start; 
+  justify-content: center;
+  padding: 60px;
+  gap: 50px;
+  margin-bottom: 10px;
+}
+
+  
+.recent-applicants-box {
+  border: 1px solid #ccc;
+  border-radius: 8px;   
+  background-color: #fff;
+  padding: 16px;
+  box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.25);
+  width: calc((100% - 150px) / 3); /* 100px accounts for 2 gaps of 50px each */
+}
+
+  
+
+  .jobs-box{
+    flex: 0 0 250;
+    border: 1px solid #ccc;
+    border-radius: 8px;   
+    background-color: #fff;
+    padding: 16px;
+    box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.25);
+  }
+  
+
+  .recent-applicants-heading {
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+    text-align: center;
+  }
+  
+  .recent-applicants {
+    display: flex;
+    flex-direction: column;
+    gap: 16px; 
+  }
+  
+
+  

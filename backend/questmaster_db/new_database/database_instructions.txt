@@ -1,0 +1,3 @@
+Database information:
+
+Please enter times as ISO8601 strings. If there's any issues comparing times then let me know and I'll change it to unix time which is probably easier to compare. Use the applications table to find recent applications for a job.

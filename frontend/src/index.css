@@ -1,0 +1,210 @@
+/* Fonts: We USE */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  font-family: "Verdana";
+}
+
+
+header {
+  background-color: #ebebeb;
+  padding: 1rem 2rem; /* spacing around content */
+  border-bottom: 1px solid #ccc;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #000;
+  text-decoration: none;
+}
+
+.right-section {
+  display: flex;
+  gap: 1rem; /* space between the two links */
+}
+
+.btn {
+  text-decoration: none;
+  font-family: "Verdana", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none; 
+}
+
+.green-btn {
+  background-color: #ffffff;
+  color: #009d05;
+  border: 1px solid #009d05;
+}
+
+.white-btn {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #ccc;
+}
+
+.white-btn:hover {
+  background-color: #f7f7f7;
+}
+
+
+.job-tiles {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 42px;
+  padding-top: 73px;
+  padding-bottom: 163px;
+}
+
+.job-tile {
+  width: auto;
+  height: auto;
+  max-width: 500px; /*CHANGE THIS TO MAKE BOXES LESS */
+  min-width: 450px;
+  flex-basis: auto;
+  box-shadow: 0px 0px 12px 2px rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 13px;
+  padding-bottom: 20px;
+  background-color: white;
+  backdrop-filter: blur(2px);
+}
+
+.job-info{
+  margin-left: 3%;
+}
+
+
+.job-tile-title {
+  color: #009D05;
+  font-family: "Verdana";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-left: 3%;
+  margin-bottom: 1rem; /* small gap below title */
+}
+
+.job-details {
+  color: #000;
+  font-family: "Verdana";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: normal;
+  line-height: normal;
+  line-height: 40%;
+}
+
+.job-description {
+  color: #646161;
+  font-family: "Verdana";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: normal;
+  line-height: normal;
+  margin-top: 0.5%;
+  font-weight: 600;
+  line-height: 100%;
+}
+
+
+.job-more-info-button {
+  padding: 10px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 30%;
+}
+
+.job-more-info-button:hover {
+  background-color: #218838;
+}
+
+
+html, body, #root, .app-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.content-wrap {
+  flex: 1;  /* Pushes the footer to the bottom */
+}
+
+.form-textarea {
+  resize: vertical;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  min-height: 100px;
+  width: 100%;
+}
+.submit-button {
+  padding: 10px 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.submit-button:hover {
+  background-color: #218838;
+}
+.form-input::placeholder,
+.form-textarea::placeholder {
+    color: #555555;
+    font-style: italic;
+    font-family: Arial, sans-serif; /* Set your desired font family */
+    font-size: 14px; /* Set your desired font size */
+}
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+
+.empty-button{
+  padding: 10px 15px;
+  background-color: #e24826;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.empty-button:hover {
+  background-color: #aa3115;
+}

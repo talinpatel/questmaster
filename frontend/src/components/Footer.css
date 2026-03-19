@@ -1,0 +1,28 @@
+.main-footer{
+    background-color:#ebebeb;
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+    background-color:#ebebeb;
+    font-family: 'Verdana';
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+}
+
+
+
+.text{
+    text-decoration: none;
+    color: black;
+}
+
+.dot {
+    margin: 0 5px;
+  }
+  

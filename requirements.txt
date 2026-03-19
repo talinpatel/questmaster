@@ -1,0 +1,10 @@
+argon2_cffi
+Flask
+Flask-Login
+python-dotenv
+gunicorn
+mysql-connector-python
+icalendar
+pytz
+pandas
+python-dotenv

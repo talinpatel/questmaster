@@ -1,0 +1,177 @@
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    padding: 20px;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.profile-title {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.profile-subtitle {
+    text-align: center;
+    color: #8d8d94;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-input {
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-textarea {
+    resize: vertical;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    min-height: 100px;
+}
+
+.submit-button {
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.submit-button:hover {
+    background-color: #218838;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+    color: #555555;
+    font-style: italic;
+    font-family: Arial, sans-serif; /* Set your desired font family */
+    font-size: 14px; /* Set your desired font size */
+}
+
+/* Weekly Schedule Section Styling */
+.day-container {
+    margin-bottom: 15px;
+  }
+  
+  .day-label {
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+  }
+  
+  /* Container for each day's time slots */
+  .time-slots {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centers everything horizontally */
+    gap: 15px;
+  }
+  
+  /* Header row for Start/End Time labels */
+  .time-slot-headers {
+    display: flex;
+    justify-content: center;
+    gap: 40px; /* increase or decrease as desired */
+    font-weight: bold;
+    margin-bottom: -5px; /* slight negative margin to pull closer if needed */
+  }
+  
+  /* Each pair of time inputs (start/end) */
+  .time-slot {
+    display: flex;
+    justify-content: center;
+    gap: 50px; /* spacing between the two time pickers */
+  }
+  
+  /* Add Time button styling */
+  .add-time-btn {
+    padding: 6px 12px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .add-time-btn:hover {
+    background-color: #218838;
+  }
+  
+  
+
+  .job-form-container {
+    background-color: #fff;
+    text-align: left;
+    border-radius: 8px;
+    padding: 30px;
+    width: 600px;
+    max-width: 600px;
+    margin: 40px auto; /* Centers the box and adds spacing from the top/bottom */
+    box-shadow: 0px 0px 12px 2px rgba(0, 0, 0, 0.25);
+  }
+
+  input[type="checkbox"] {
+    accent-color: #28a745;
+  }
+  
+.delete-title{
+  text-align: center;
+  margin-bottom: 5px;
+  color: #e24826;
+}
+
+.delete-button {
+  padding: 10px 15px;
+  background-color: #e24826;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.delete-button:hover {
+  background-color: #aa3115;
+}
+
+.delete-profile-button {
+  padding: 10px 15px;
+  background-color: #e24826;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.delete-profile-button:hover {
+  background-color: #aa3115;
+}

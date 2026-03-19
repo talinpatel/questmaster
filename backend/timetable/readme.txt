@@ -1,0 +1,1 @@
+Timetables are stored here, but .gitignored for security.

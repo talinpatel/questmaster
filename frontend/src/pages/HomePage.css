@@ -1,0 +1,106 @@
+.home-page-container {
+  width: 100vw;
+  height: 100vh;
+  box-sizing: border-box; /* ensures padding is included in width/height */
+  margin: 0;
+  padding: 50px; /* adjust if needed, or move it to an inner container */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+
+/* Top row with title + logo */
+.top-row {
+  display: flex;
+  align-items: center;
+  padding: 50px 0;
+}
+
+.title-and-logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.home-title {
+  font-size: 6rem; /* Increase from 4rem to 6rem or any desired size */
+  font-weight: bold;
+  color: #28a745;
+  margin: 0;
+}
+
+.logo-image {
+  width: 250px; /* Increase the width to scale up the image */
+  height: auto;
+}
+
+/* Main content: text on left, buttons on right */
+.content-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-top: 0px;
+}
+
+/* Text container on the left */
+.text-section {
+  flex: 1;
+  max-width: 50%;
+  margin-right: 20px;
+  padding: 20px;
+}
+
+.about-title {
+  font-size: 2.5rem;
+  margin: 0 0 10px;
+}
+
+.about-subtitle {
+  font-size: 1.75rem;
+  margin: 10px 0;
+}
+
+/* Right side for the buttons, centered horizontally */
+.image-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ------------------ BUTTON STYLES ------------------ */
+.home-login-btn,
+.home-signup-btn {
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  font-size: 1.3rem;
+  padding: 16px 40px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Sign Up (white) button */
+.home-signup-btn {
+  background-color: #ffffff;
+  color: #28a745;
+  border: 2px solid #28a745;
+}
+
+/* Login (green) button */
+.home-login-btn {
+  background-color: #28a745;
+  color: #ffffff;
+  border: none;
+}
+
+.home-login-btn:hover,
+.home-signup-btn:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,20 @@
+.help-container{
+    min-width: none;
+    position: fixed;
+    overflow-y: auto;
+}
+
+.title-container{
+    align-items: start;
+    padding:15px;
+}
+
+.help-title{
+    font-size: 1.5rem;
+    color: #28a745;
+}
+
+.help-info{
+    font-size: 1.1rem;
+    /* overflow-y: scroll; */
+}

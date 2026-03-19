@@ -1,0 +1,43 @@
+.instructions-title{
+    text-align: center;
+}
+
+.upload-timetable-button{
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 750px;
+}
+
+.remove-timetable-button{
+    padding: 10px 15px;
+    background-color: #e24826;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 750px;
+}
+
+.timetable-dashboard-container {
+    display: flex;
+    align-items: flex-start; 
+    justify-content: center;
+    padding: 60px;
+    gap: 50px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+  }
+
+  .timetable-dashboard-containers-buttons {
+    display: flex;
+    align-items: center;       
+    justify-content: center;   
+    margin: 0 auto;            
+    gap: 50px;
+    padding: 10px 0 10px;      
+    width: 775px;              
+}
